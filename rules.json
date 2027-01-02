@@ -1,0 +1,19 @@
+{
+  "default_category": "Uncategorized",
+  "rules": [
+    {"match": "MOVING GENERAL", "category": "Dining"},
+    {"match": "OCEAN CITY", "category": "Entertainment"},
+    {"match": "MCDONALD", "category": "Fast Food"},
+    {"match": "STARBUCKS|DUNKIN", "category": "Coffee"},
+    {"match": "CHICK[- ]?FIL[- ]?A|SUBWAY|PANDA EXPRESS|CHIPOTLE|DOLORES|WINGSTOP", "category": "Fast Food"},
+    {"match": "KROGER|ALDI|TRADER JOE|WHOLE FOODS|COSTCO|SHOPIRITE", "category": "Groceries"},
+    {"match": "CONED|ELECTRIC|UTILIT|INTERNET|CABLE|SEWER", "category": "Bills"},
+    {"match": "NETFLIX|SPOTIFY|DISNEY|PRIME VIDEO|PRIME*|APPLE.COM/BILL|GOOGLE ONE|ICLOUD|XBOX|SUBSTACK", "category": "Subscriptions"},
+    {"match": "UBER|LYFT", "category": "Transport"},
+    {"match": "SHELL|CHEVRON|EXXON|BP CO", "category": "Fuel"},
+    {"match": "AMAZON MKTPL|AMAZON", "category": "Shopping"},
+    {"match": "RESTAURANT|GRILL|BISTRO|CANTINA|TAVERNA|BREWING|BREWHouse", "category": "Dining"},
+    {"match": "SESH PRODUCTS", "category": "Personal"},
+    {"match": "KAPLANASSOCIATES|KAPLAN ASSOCIATES", "category": "Services"}
+  ]
+}
